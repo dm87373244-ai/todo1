@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 25px;
+    background:rgb(108, 108, 218)
+}
+
+h2 {
+    text-align: center;
+}
+
+.buttons {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 11px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: silver;
+}
+
+th, td {
+    padding: 12px;
+    border: 2px solid black;
+    text-align: center;
+}
+
+.completed {
+    background-color: green;
+}
+
+.pending {
+    background-color:rgb(214, 66, 66);
+}
